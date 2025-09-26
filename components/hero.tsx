@@ -39,11 +39,10 @@ export default function Hero() {
             className="text-lg md:text-xl text-white mb-8 max-w-2xl mx-auto text-pretty drop-shadow-2xl animate-in fade-in-0 slide-in-from-bottom-4 duration-1000 delay-300"
             style={{ color: "#ffffff" }}
           >
-            Musa Rosa es tu centro de estética profesional en Machachi. Especialistas en extensiones de pestañas,
-            microblading de cejas, tratamientos faciales anti-edad y cuidado corporal. Ubicados junto a la Pizzería El
-            Artesano.
-          </p>
 
+
+            Tu belleza merece lo mejor: en Musa Rosa ofrecemos servicios y tratamientos profesionales de pestañas, cejas, faciales y corporales para que luzcas y te sientas espectacular.
+          </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center animate-in fade-in-0 slide-in-from-bottom-4 duration-1000 delay-500">
             <Button
               size="lg"

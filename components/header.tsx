@@ -153,7 +153,7 @@ export default function Header() {
 
           <div className="hidden md:flex items-center space-x-4">
             <a
-              href="https://www.instagram.com/musa_rosa_salon"
+              href="https://www.instagram.com/musa_rosa20/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted-foreground hover:text-pink-500 transition-all duration-300 hover:scale-110 hover:rotate-12"
@@ -161,7 +161,7 @@ export default function Header() {
               <Instagram size={20} />
             </a>
             <a
-              href="https://www.tiktok.com/@musa_rosa_salon"
+              href="https://www.tiktok.com/@musa_rosa20"
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted-foreground hover:text-black transition-all duration-300 hover:scale-110 hover:rotate-12"
@@ -270,7 +270,7 @@ export default function Header() {
               {/* Mobile Social Media */}
               <div className="flex items-center space-x-4 pt-4">
                 <a
-                  href="https://www.instagram.com/musa_rosa_salon"
+                  href="https://www.instagram.com/musa_rosa20/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-muted-foreground hover:text-pink-500 transition-all duration-300 hover:scale-110"
@@ -278,7 +278,7 @@ export default function Header() {
                   <Instagram size={20} />
                 </a>
                 <a
-                  href="https://www.tiktok.com/@musa_rosa_salon"
+                  href="https://www.tiktok.com/@musa_rosa20"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-muted-foreground hover:text-black transition-all duration-300 hover:scale-110"

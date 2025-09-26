@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   description:
     "🌸 Salón de belleza profesional en Machachi especializado en extensiones de pestañas, microblading de cejas, tratamientos faciales y corporales. ✨ Resalta tu belleza natural con técnicas avanzadas y productos premium. Reserva tu cita al 0959934664",
   keywords:
-    "salón de belleza Machachi, extensiones de pestañas Machachi, microblading cejas Ecuador, tratamientos faciales profesionales, depilación láser, centro de estética Machachi, belleza natural, pestañas postizas, cejas perfectas, facial anti-edad, cuidado de la piel, Musa Rosa belleza, salón cerca pizzería El Artesano",
+    "salón de belleza Machachi, extensiones de pestañas Machachi,Ecuador, tratamientos faciales profesionales, depilación láser, centro de estética Machachi, belleza natural, pestañas postizas, cejas perfectas, facial anti-edad, cuidado de la piel, Musa Rosa belleza, salón cerca pizzería El Artesano",
   authors: [{ name: "Musa Rosa Salón de Belleza" }],
   creator: "Musa Rosa",
   publisher: "Musa Rosa Salón de Belleza",
@@ -33,9 +33,9 @@ export const metadata: Metadata = {
     locale: "es_EC",
     url: "https://musarosa.com",
     siteName: "Musa Rosa - Salón de Belleza",
-    title: "Musa Rosa - Salón de Belleza en Machachi | Extensiones de Pestañas y Microblading",
+    title: "Musa Rosa - Salón de Belleza en Machachi | Extensiones de Pestañas y lifting",
     description:
-      "🌸 Salón de belleza profesional en Machachi. Extensiones de pestañas, microblading, faciales y más. ✨ Resalta tu belleza natural. Reserva: 0959934664",
+      "🌸 Salón de belleza profesional en Machachi. Extensiones de pestañas, lifting, faciales y más. ✨ Resalta tu belleza natural. Reserva: 0959934664",
     images: [
       {
         url: "/elegant-beauty-salon-interior-with-soft-pink-light.jpg",
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     creator: "@musarosa",
     title: "Musa Rosa - Salón de Belleza en Machachi | Extensiones de Pestañas",
     description:
-      "🌸 Salón de belleza profesional en Machachi. Extensiones de pestañas, microblading, faciales. Reserva: 0959934664",
+      "🌸 Salón de belleza profesional en Machachi. Extensiones de pestañas, lifting, faciales. Reserva: 0959934664",
     images: ["/elegant-beauty-salon-interior-with-soft-pink-light.jpg"],
   },
 
@@ -83,7 +83,7 @@ export default function RootLayout({
               "@type": "BeautySalon",
               name: "Musa Rosa",
               description:
-                "Salón de belleza profesional especializado en extensiones de pestañas, microblading de cejas, tratamientos faciales y corporales en Machachi, Ecuador.",
+                "Salón de belleza profesional especializado en extensiones de pestañas, diseño de cejas, tratamientos faciales y corporales en Machachi, Ecuador.",
               url: "https://musarosa.com",
               telephone: "+593959934664",
               address: {
@@ -103,14 +103,14 @@ export default function RootLayout({
               servedCuisine: [],
               serviceType: [
                 "Extensiones de Pestañas",
-                "Microblading de Cejas",
+                "Diseño de Cejas",
                 "Tratamientos Faciales",
                 "Tratamientos Corporales",
                 "Depilación",
                 "Cuidado de la Piel",
               ],
               areaServed: "Machachi, Ecuador",
-              sameAs: ["https://www.instagram.com/musa_rosa20?igsh=bjlqZmtwcmI0N2hj", "www.tiktok.com/@musa_rosa20"],
+              sameAs: ["https://www.instagram.com/musa_rosa20/", "https://www.tiktok.com/@musa_rosa20"],
             }),
           }}
         />

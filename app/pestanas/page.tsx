@@ -24,7 +24,7 @@ const pestanasServices = [
     name: "Extensiones de Pestañas Pelo a Pelo",
     description:
       "Un tratamiento que realza tu mirada aplicando pestañas una a una sobre tus naturales, logrando un acabado natural y personalizado.",
-    duration: "30min - 2 horas",
+    duration: "1:30min - 2 horas",
     resultDuration: "4 - 6 semanas",
     benefits: [
       "Personalización según tu estilo",

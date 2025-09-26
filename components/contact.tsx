@@ -161,7 +161,7 @@ export default function Contact() {
 
                 <div className="flex justify-center items-center space-x-4 md:space-x-6">
                   <a
-                    href="https://www.instagram.com/musa_rosa_salon"
+                    href="https://www.instagram.com/musa_rosa20/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex flex-col items-center justify-center group transition-all duration-300"
@@ -179,7 +179,7 @@ export default function Contact() {
                   </a>
 
                   <a
-                    href="https://www.tiktok.com/@musa_rosa_salon"
+                    href="https://www.tiktok.com/@musa_rosa20"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex flex-col items-center justify-center group transition-all duration-300"
