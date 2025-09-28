@@ -37,11 +37,11 @@ export default function Services() {
   ]
 
   return (
-    <section id="servicios" className="py-16 md:py-24 bg-background">
+    <section id="servicios" className="py-16 md:py-24 bg-gradient-to-b from-white to-pink-50">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-serif font-bold text-foreground mb-4">
-            Servicios de Belleza Profesionales en <span className="text-primary">Machachi</span>
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-5xl font-serif font-bold text-foreground mb-4 animate-in fade-in-0 slide-in-from-top-8 duration-1000">
+            Nuestros <span className="text-primary">Servicios de Belleza</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto text-pretty">
             Descubre nuestra amplia gama de tratamientos especializados: extensiones de pestañas, microblading de cejas,
@@ -53,7 +53,7 @@ export default function Services() {
           {services.map((service, index) => (
             <Card
               key={index}
-              className="group hover:shadow-xl hover:shadow-primary/20 transition-all duration-300 border-2 border-black bg-card hover:scale-105 hover:-translate-y-2"
+              className="group hover:shadow-2xl hover:shadow-primary/30 transition-all duration-300 border-2 border-black hover:border-primary bg-card hover:scale-105 hover:-translate-y-2"
             >
               <CardContent className="p-0">
                 <div className="relative overflow-hidden rounded-t-lg">
@@ -67,7 +67,7 @@ export default function Services() {
 
                 <div className="p-6">
                   <div className="flex items-center mb-3">
-                    <span className="text-2xl mr-3 group-hover:scale-125 transition-transform duration-300">
+                    <span className="text-2xl mr-3 group-hover:scale-125 group-hover:rotate-12 transition-transform duration-300">
                       {service.icon}
                     </span>
                     <h3 className="text-xl font-serif font-semibold text-card-foreground group-hover:text-primary transition-colors duration-300">
@@ -100,7 +100,7 @@ export default function Services() {
                 "Hola, mi nombre es _____ y me gustaría consultar sobre sus servicios. Podrían proporcionarme información sobre precios y disponibilidad?"
               window.open(`https://wa.me/593959934664?text=${encodeURIComponent(message)}`, "_blank")
             }}
-            className="bg-secondary hover:bg-secondary/90 text-secondary-foreground px-8 py-3 rounded-lg font-semibold transition-all duration-300 border-2 border-black hover:scale-105 hover:shadow-lg"
+            className="bg-gradient-to-r from-primary to-secondary text-primary-foreground px-10 py-4 rounded-lg font-bold text-lg transition-all duration-300 shadow-lg hover:scale-105 hover:shadow-primary/40"
           >
             Consulta Precios y Disponibilidad
           </button>

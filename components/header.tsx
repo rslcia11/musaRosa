@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useState, useEffect } from "react"
 import { Menu, X, Instagram, MessageCircle, ChevronDown } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
@@ -44,19 +44,19 @@ export default function Header() {
   const handleServicesMouseLeave = () => {
     hoverTimeout = setTimeout(() => {
       setIsServicesOpen(false)
-    }, 300) // 300ms delay before closing
+    }, 300)
   }
 
   return (
-    <header className="bg-background/95 backdrop-blur-sm border-b border-border sticky top-0 z-50">
+    <header
+      className={`sticky top-0 z-50 transition-all duration-300 bg-gradient-to-r from-pink-100 to-pink-50 shadow-lg border-b-2 border-black`}>
       <div className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
           {/* Logo */}
           <div className="flex items-center">
             <Link
               href="/"
-              className="text-2xl md:text-3xl font-serif font-bold text-primary hover:text-primary/90 transition-all duration-300 hover:scale-105"
-            >
+              className={`text-2xl md:text-3xl font-serif font-bold hover:text-primary/90 transition-all duration-300 hover:scale-105 text-primary`}>
               Musa Rosa
             </Link>
           </div>
@@ -65,8 +65,7 @@ export default function Header() {
           <nav className="hidden md:flex items-center space-x-8">
             <button
               onClick={scrollToTop}
-              className="text-foreground hover:text-primary transition-all duration-300 hover:scale-105 relative group"
-            >
+              className="text-gray-800 hover:text-primary transition-all duration-300 hover:scale-105 relative group">
               Inicio
               <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span>
             </button>
@@ -161,7 +160,7 @@ export default function Header() {
               <Instagram size={20} />
             </a>
             <a
-              href="https://www.tiktok.com/@musa_rosa20"
+              href="https://www.tiktok.com/@musa_rosa20/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted-foreground hover:text-black transition-all duration-300 hover:scale-110 hover:rotate-12"
@@ -278,7 +277,7 @@ export default function Header() {
                   <Instagram size={20} />
                 </a>
                 <a
-                  href="https://www.tiktok.com/@musa_rosa20"
+                  href="https://www.tiktok.com/@musa_rosa20/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-muted-foreground hover:text-black transition-all duration-300 hover:scale-110"

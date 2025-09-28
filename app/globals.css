@@ -5,9 +5,9 @@
 
 :root {
   /* Updated to pink and white color palette with elegant black borders */
-  --background: #ffffff;
+  --background: #fce7f3;
   --foreground: #1f2937;
-  --card: #fdf2f8;
+  --card: #ffffff;
   --card-foreground: #1f2937;
   --popover: #ffffff;
   --popover-foreground: #1f2937;
@@ -15,7 +15,7 @@
   --primary-foreground: #ffffff;
   --secondary: #f9a8d4;
   --secondary-foreground: #1f2937;
-  --muted: #fdf2f8;
+  --muted: #ffffff;
   --muted-foreground: #6b7280;
   --accent: #ec4899;
   --accent-foreground: #ffffff;
@@ -30,7 +30,7 @@
   --chart-4: #be185d;
   --chart-5: #831843;
   --radius: 0.5rem;
-  --sidebar: #fdf2f8;
+  --sidebar: #ffffff;
   --sidebar-foreground: #1f2937;
   --sidebar-primary: #ec4899;
   --sidebar-primary-foreground: #ffffff;
@@ -71,8 +71,8 @@
 }
 
 @theme inline {
-  --font-sans: var(--font-source-sans);
-  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-atma);
+  --font-serif: var(--font-dancing-script);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);

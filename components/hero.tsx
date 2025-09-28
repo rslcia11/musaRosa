@@ -17,8 +17,8 @@ export default function Hero() {
           alt="Musa Rosa - Salón de Belleza en Machachi especializado en extensiones de pestañas, microblading de cejas y tratamientos faciales profesionales"
           className="w-full h-full object-cover"
         />
-        {/* reducing background overlay opacity from 70% to 30% to make it less dark */}
-        <div className="absolute inset-0 bg-black/30"></div>
+        <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-black/20 to-transparent"></div>
+        
       </div>
 
       <div className="relative z-10 container mx-auto px-4 text-center">
@@ -27,7 +27,7 @@ export default function Hero() {
             <span style={{ color: "#ffffff" }}>Salón de Belleza en</span>
             <span
               className="text-pink-400 hover:text-pink-300 transition-colors duration-300"
-              style={{ color: "#f472b6" }}
+              style={{ color: "#ffffff" }}
             >
               {" "}
               Machachi{" "}

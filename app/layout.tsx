@@ -1,18 +1,18 @@
 import type React from "react"
 import type { Metadata } from "next"
-import { Playfair_Display, Source_Sans_3 as Source_Sans_Pro } from "next/font/google"
+import { Atma, Dancing_Script } from "next/font/google"
 import "./globals.css"
 
-const playfair = Playfair_Display({
+const dancingScript = Dancing_Script({
   subsets: ["latin"],
-  variable: "--font-playfair",
+  variable: "--font-dancing-script",
   display: "swap",
 })
 
-const sourceSans = Source_Sans_Pro({
+const atma = Atma({
   subsets: ["latin"],
-  weight: ["300", "400", "600", "700"],
-  variable: "--font-source-sans",
+  weight: ["300", "400", "500", "600", "700"],
+  variable: "--font-atma",
   display: "swap",
 })
 
@@ -73,7 +73,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="es" className={`${playfair.variable} ${sourceSans.variable} antialiased`}>
+    <html lang="es" className={`${dancingScript.variable} ${atma.variable} antialiased`}>
       <head>
         <script
           type="application/ld+json"

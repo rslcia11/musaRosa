@@ -1,13 +1,13 @@
 export default function About() {
   return (
-    <section className="py-16 md:py-24 bg-background">
+    <section className="py-16 md:py-24 bg-gradient-to-b from-white to-pink-50">
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-serif font-bold text-foreground mb-8">
             Centro de Estética <span className="text-primary">Musa Rosa</span> en Machachi
           </h2>
 
-          <div className="bg-card rounded-lg p-8 md:p-12 shadow-sm hover:shadow-lg hover:scale-105 transition-all duration-300 border-2 border-transparent hover:border-primary/20">
+          <div className="bg-card rounded-lg p-8 md:p-12 shadow-lg hover:scale-105 transition-all duration-300 border-2 border-black hover:border-primary">
             <p className="text-lg md:text-xl text-card-foreground leading-relaxed text-pretty">
               Musa Rosa es el salón de belleza líder en Machachi, especializado en tratamientos profesionales de pestañas , cejas, faciales y corporales.Ubicados
               estratégicamente junto a la Pizzería El Artesano en la Calle Sucre y Pérez Pareja, ofrecemos técnicas

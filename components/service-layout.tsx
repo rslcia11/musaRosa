@@ -9,7 +9,7 @@ interface ServiceLayoutProps {
 
 export default function ServiceLayout({ children }: ServiceLayoutProps) {
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-gradient-to-b from-white to-pink-50">
       <Header />
       <main>{children}</main>
       <Contact />

@@ -4,13 +4,13 @@ export default function Footer() {
   const currentYear = new Date().getFullYear()
 
   return (
-    <footer className="bg-foreground text-background py-12">
+    <footer className="bg-gradient-to-r from-primary to-secondary text-primary-foreground py-12">
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* Logo y Descripción */}
           <div className="text-center md:text-left">
-            <h3 className="text-2xl font-serif font-bold text-primary mb-4">Musa Rosa</h3>
-            <p className="text-background/80 text-sm leading-relaxed">
+            <h3 className="text-2xl font-serif font-bold text-white mb-4">Musa Rosa</h3>
+            <p className="text-white/90 text-sm leading-relaxed">
               Tu centro de estética de confianza. Resaltamos tu belleza natural con profesionalismo y cuidado
               personalizado.
             </p>
@@ -18,8 +18,8 @@ export default function Footer() {
 
           {/* Información de Contacto */}
           <div className="text-center">
-            <h4 className="font-semibold text-background mb-4">Contacto</h4>
-            <div className="space-y-2 text-sm text-background/80">
+            <h4 className="font-semibold text-white mb-4">Contacto</h4>
+            <div className="space-y-2 text-sm text-white/90">
               <p>Calle Sucre y Pérez Pareja</p>
               <p>Junto a la notaría 2 y pizzería el artesano</p>
               <p>📞 0959934664</p>
@@ -30,40 +30,46 @@ export default function Footer() {
 
           {/* Redes Sociales */}
           <div className="text-center md:text-right">
-            <h4 className="font-semibold text-background mb-4">Síguenos</h4>
+            <h4 className="font-semibold text-white mb-4">Síguenos</h4>
             <div className="flex justify-center md:justify-end space-x-4 mb-4">
               <a
-                href="#"
-                className="w-10 h-10 bg-background/10 hover:bg-primary/20 rounded-full flex items-center justify-center transition-colors"
+                href="https://www.instagram.com/musa_rosa20/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors"
                 aria-label="Instagram"
               >
-                <Instagram className="w-5 h-5 text-background" />
+                <Instagram className="w-5 h-5 text-white" />
               </a>
               <a
-                href="#"
-                className="w-10 h-10 bg-background/10 hover:bg-primary/20 rounded-full flex items-center justify-center transition-colors"
-                aria-label="Facebook"
+                href="https://www.tiktok.com/@musa_rosa20"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors"
+                aria-label="TikTok"
               >
-                <Facebook className="w-5 h-5 text-background" />
+                <svg className="w-5 h-5 text-white" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+                </svg>
               </a>
               <a
                 href="https://wa.me/593959934664"
-                className="w-10 h-10 bg-background/10 hover:bg-secondary/20 rounded-full flex items-center justify-center transition-colors"
+                className="w-10 h-10 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors"
                 aria-label="WhatsApp"
               >
-                <MessageCircle className="w-5 h-5 text-background" />
+                <MessageCircle className="w-5 h-5 text-white" />
               </a>
             </div>
-            <p className="text-xs text-background/60">Comparte tu experiencia con #MusaRosa</p>
+            <p className="text-xs text-white/80">Comparte tu experiencia con #MusaRosa</p>
           </div>
         </div>
 
         {/* Línea divisoria */}
-        <div className="border-t border-background/20 mt-8 pt-8">
-          <div className="flex flex-col md:flex-row justify-between items-center text-sm text-background/60">
+        <div className="border-t border-white/30 mt-8 pt-8">
+          <div className="flex flex-col md:flex-row justify-between items-center text-sm text-white/80">
             <p>© {currentYear} Musa Rosa. Todos los derechos reservados.</p>
             <p className="flex items-center mt-2 md:mt-0">
-              Hecho con <Heart className="w-4 h-4 mx-1 text-secondary" /> para realzar tu belleza
+              Hecho con <Heart className="w-4 h-4 mx-1 text-white" /> para realzar tu belleza
             </p>
           </div>
         </div>
