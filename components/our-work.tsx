@@ -98,6 +98,30 @@ const workData = {
       description: "Depilación con hilo y pigmentación de cejas",
       type: "video",
     },
+    {
+      id: 15,
+      src: "/video13.mp4",
+      alt: "Cejas",
+      category: "Cejas",
+      description: "Depilación de cejas con hilo",
+      type: "video",
+    },
+    {
+      id: 16,
+      src: "/video14.mp4",
+      alt: "Cejas",
+      category: "Cejas",
+      description: "Diseño, depilación y pigmentación de cejas",
+      type: "video",
+    },
+    {
+      id: 17,
+      src: "/video15.mp4",
+      alt: "Cejas",
+      category: "Cejas",
+      description: "Depilación y pigmentación de cejas",
+      type: "video",
+    },
   ],
   Faciales: [
     {

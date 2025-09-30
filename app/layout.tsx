@@ -17,6 +17,7 @@ const atma = Atma({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://musarosaerikajimenez.com"),
   title: "Musa Rosa - Salón de Belleza en Machachi | Extensiones de Pestañas, Microblading y Faciales",
   description:
     "🌸 Salón de belleza profesional en Machachi especializado en extensiones de pestañas, microblading de cejas, tratamientos faciales y corporales. ✨ Resalta tu belleza natural con técnicas avanzadas y productos premium. Reserva tu cita al 0959934664",
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "es_EC",
-    url: "https://musarosa.com",
+    url: "https://musarosaerikajimenez.com",
     siteName: "Musa Rosa - Salón de Belleza",
     title: "Musa Rosa - Salón de Belleza en Machachi | Extensiones de Pestañas y lifting",
     description:
